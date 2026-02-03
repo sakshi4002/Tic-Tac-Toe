@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <div class="title">Tic-Tac-Toe</div>
+
+    <div class="playerinfo">
+
+        <div class="player-input">
+            <span>Name - Player 1</span><br>
+            <input type="text" id="player1"><br>
+
+            <span>Name - Player 2</span><br>
+            <input type="text" id="player2"><br>
+
+            <button onclick="gameUI()">Start</button>
+            <button onclick="defaultUI()">Continue</button>
+        </div>
+
+        <div class="scoreboard hidden">
+            <div class="heading">Scoreboard</div>
+
+            <div class="score">
+                <div>
+                    <span id="p1-name">Player 1</span> :
+                    <span id="p1-score">0</span>
+                </div>
+                <div>
+                    <span id="p2-name">Player 2</span> :
+                    <span id="p2-score">0</span>
+                </div>
+            </div>
+
+            <div class="score-actions">
+                <button onclick="reset()">Reset</button>
+                <button onclick="restart()">Restart</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="parent">
+        <div class="game-wrapper">
+
+            <!-- WINNING LINE -->
+            <div class="win-line" id="line"></div>
+
+            <div class="gamebox">
+                <button class="box" id="0"></button>
+                <button class="box" id="1"></button>
+                <button class="box" id="2"></button>
+                <button class="box" id="3"></button>
+                <button class="box" id="4"></button>
+                <button class="box" id="5"></button>
+                <button class="box" id="6"></button>
+                <button class="box" id="7"></button>
+                <button class="box" id="8"></button>
+            </div>
+
+        </div>
+    </div>
+
+    <h2 id="winner"></h2>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
